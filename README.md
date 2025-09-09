@@ -12,11 +12,7 @@ This document covers the system architecture, API contracts, database schema, an
 
 # Analysis
 
-![Untitled diagram _ Mermaid Chart-2025-09-09-090032.png](attachment:f3487a76-e782-49d5-ad79-c56d75153600:Untitled_diagram___Mermaid_Chart-2025-09-09-090032.png)
 
-![Untitled diagram _ Mermaid Chart-2025-09-09-090136.png](attachment:8e27877e-fc2c-4fa3-bfd3-6c223cce6ef0:Untitled_diagram___Mermaid_Chart-2025-09-09-090136.png)
-
-![Untitled diagram _ Mermaid Chart-2025-09-09-090229.png](attachment:892cb5a9-8062-4eb0-99f0-46cbe2ac3e15:Untitled_diagram___Mermaid_Chart-2025-09-09-090229.png)
 
 # **Authentication & Authorization**
 
