@@ -11,6 +11,17 @@ The Stadium Ticket Booking System is designed to handle user authentication, bro
 This document covers the system architecture, API contracts, database schema, and flow diagrams.
 
 # Analysis
+### 1. Service Layer Architecture
+![Service Layer](./images/Untitled%20diagram%20_%20Mermaid%20Chart-2025-09-09-112711.png)
+
+### 2. Sequence Diagram
+![Sequence Diagram](./images/Untitled%20diagram%20_%20Mermaid%20Chart-2025-09-09-090229.png)
+
+### 3. ER Diagram
+![ER Diagram](./images/Untitled%20diagram%20_%20Mermaid%20Chart-2025-09-09-090136.png)
+
+### 4. DB Relationship Diagram
+![DB Relationship](./images/Untitled%20diagram%20_%20Mermaid%20Chart-2025-09-09-090032.png)
 
 
 
